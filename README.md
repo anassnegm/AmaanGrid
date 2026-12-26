@@ -5,7 +5,7 @@
 > - **Best Project Award — Designing Human Centered Software**
 > - **Best Project Award — Project Management**
 
-> **Live 1080p System Demo:** The full unedited 1080p system walkthrough plays directly on my portfolio website.  
+> **Live 1080p System Demo:** Watch the full unedited 1080p AmaanGrid Demo live on my portfolio: **[https://anas-negm.vercel.app](https://anas-negm.vercel.app/#amaangrid-demo)**  
 > **Source Code Notice:** Source code for AmaanGrid is kept private in a shared team repository and is available for live technical walkthroughs during interviews.
 
 ---
