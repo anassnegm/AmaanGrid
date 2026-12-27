@@ -13,17 +13,17 @@
 ## Overview
 **AmaanGrid** is a 4-tier edge-to-cloud driver safety and emergency response monorepo governed by frozen **Pydantic v2** schema contracts (`shared/schemas.py`). A real-time cabin computer-vision engine monitors driver state and posts severe events to a directional geofencing **FastAPI** emergency backend, fanning out **WebSocket** alerts and cached Egyptian Arabic TTS guidance to an installable **React / MapLibre 3D HUD PWA** while streaming 60-second H.264 black-box packages to a **Flask / Gunicorn** forensics replay dashboard.
 
-## Screenshots
+## Live Application Screenshots
 
-| Speed-Adaptive 3D Geofencing HUD | Real-Time Hazard & Arabic Voice Alert |
+| Live Map View (React + MapLibre GL JS) | Active Warnings & Directional Geofencing |
 | :---: | :---: |
-| ![Speed-adaptive 3D MapLibre geofencing HUD](screenshots/01-speed-adaptive-geofencing-hud.jpg) | ![Real-time emergency collision and Arabic voice alert](screenshots/02-emergency-alert-arabic-voice.jpg) |
-| *Dynamic protection radius scaling with speed (25s TTC cone + 3D HUD).* | *Automated HazMat/collision alert with live ETA, distance, and Arabic audio guidance.* |
+| ![AmaanGrid live MapLibre GL map and control console](screenshots/01-live-map.png) | ![AmaanGrid active HazMat hazard and geofencing warnings on live map](screenshots/02-map-warnings.png) |
+| *Live synced corridor map with speed-adaptive 625 m protection envelope and connected Driver HUD.* | *Active HazMat rollover warning with hazard zone, live FastAPI relay, distance, and ETA alert.* |
 
-| Cabin Computer Vision & EAR Triage | Black-Box Forensics Replay Dashboard |
+| Live Cabin Dashcam / Vision HUD | Black-Box Forensics Replay Dashboard |
 | :---: | :---: |
-| ![Real-time cabin driver monitoring CV HUD and EAR waveform](screenshots/03-driver-monitoring-cv-hud.jpg) | ![Black-box 60s forensics replay dashboard with telemetry](screenshots/04-blackbox-forensics-dashboard.jpg) |
-| *Live OpenCV/MediaPipe/YOLOv8 cabin monitoring with EAR threshold tracking and Arabic voice triage.* | *Synced 60s H.264 MP4/JSON/CSV incident replay and telemetry timeline analytics.* |
+| ![AmaanGrid live OpenCV MediaPipe dashcam vision HUD](screenshots/03-dashcam-hud.png) | ![AmaanGrid Flask black-box forensics replay dashboard](screenshots/04-blackbox-forensics.png) |
+| *3-zone non-overlapping OpenCV/MediaPipe cabin HUD showing live Using Phone detection, EAR, and pose telemetry.* | *Flask forensics replay dashboard with synced 60s MP4 playback, EAR/risk timelines, and downloadable CSV/JSON packages.* |
 
 ## System Architecture
 
