@@ -15,15 +15,15 @@
 
 ## Live Application Screenshots
 
-| Live Map View (React + MapLibre GL JS) | Active Warnings & Directional Geofencing |
+| Live Cabin Dashcam & Phone Detection HUD | Black-Box Forensics Replay Dashboard |
 | :---: | :---: |
-| ![AmaanGrid live MapLibre GL map and control console](screenshots/01-live-map.png) | ![AmaanGrid active HazMat hazard and geofencing warnings on live map](screenshots/02-map-warnings.png) |
-| *Live synced corridor map with speed-adaptive 625 m protection envelope and connected Driver HUD.* | *Active HazMat rollover warning with hazard zone, live FastAPI relay, distance, and ETA alert.* |
+| ![AmaanGrid cabin dashcam phone detection HUD](screenshots/02-dashcam-phone-detection-hud.png) | ![AmaanGrid Flask black-box forensics replay dashboard](screenshots/03-blackbox-forensics-dashboard.png) |
+| *Real-time cabin dashcam vision HUD detecting phone usage with YOLOv8 bounding box, MediaPipe eye tracking, and a 3.5-second grace progress bar.* | *Flask black-box forensics replay dashboard populated with 35 saved 60-second incident packages, synced video playback, and EAR/risk timeline charts.* |
 
-| Live Cabin Dashcam / Vision HUD | Black-Box Forensics Replay Dashboard |
-| :---: | :---: |
-| ![AmaanGrid live OpenCV MediaPipe dashcam vision HUD](screenshots/03-dashcam-hud.png) | ![AmaanGrid Flask black-box forensics replay dashboard](screenshots/04-blackbox-forensics.png) |
-| *3-zone non-overlapping OpenCV/MediaPipe cabin HUD showing live Using Phone detection, EAR, and pose telemetry.* | *Flask forensics replay dashboard with synced 60s MP4 playback, EAR/risk timelines, and downloadable CSV/JSON packages.* |
+| Mobile 3D Map HUD & Early Warning | Guardrailed First-Aid & HazMat Playbook | Driver Profile & Vehicle Setup |
+| :---: | :---: | :---: |
+| ![AmaanGrid mobile 3D map HUD with Tier 1 early warning](screenshots/01-mobile-hud-early-warning.png) | ![AmaanGrid guardrailed First-Aid and HazMat playbook](screenshots/04-first-aid-hazmat-playbook.png) | ![AmaanGrid driver profile and vehicle telemetry setup](screenshots/05-driver-profile-vehicle-setup.png) |
+| *Live mobile 3D map HUD showing a Tier 1 high-G impact early warning with dynamic 833 m highway protection range, ETA, and Arabic voice guidance.* | *Guardrailed First-Aid screen during a nearby HazMat fuel tanker emergency, displaying bystander role assignment, safety rules, and Arabic Q&A.* | *Driver profile and telemetry setup screen for selecting vehicle class (Private, Microbus, Heavy Truck, HazMat, EMT) and chronic health conditions.* |
 
 ## System Architecture
 
